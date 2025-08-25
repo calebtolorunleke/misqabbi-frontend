@@ -11,6 +11,7 @@ import Login from './pages/Login';
 import FinishSignUp from './pages/FinishSignUp';
 
 import './App.css';
+import ProductSearchFilter from './components/UI/ProductSearchFilter';
 
 const App = () => {
   return (
@@ -56,7 +57,8 @@ const App = () => {
             </MainLayout>
           }
         ></Route>
-
+        //caleb
+        <Route path="/productlist" element={<ProductSearchFilter />} />
         <Route path="/register" element={<Register />} />
         <Route path="/finishSignUp" element={<FinishSignUp />} />
         <Route path="/login" element={<Login />} />
